@@ -53,7 +53,6 @@ subscape -d example.com
 ```
 
 ### Common Options
-```
 Flag,Description
 -d <domain>,Target domain (required)
 -o <file>,Save subdomains to file
@@ -64,6 +63,5 @@ Flag,Description
 -stats,Show how many new unique subdomains each source contributed
 -version,Show version and exit
 -h,Show help with banner
-```
 
 
