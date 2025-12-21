@@ -38,3 +38,32 @@ Perfect for bug bounty hunters, red teamers, and security researchers who want m
 ```bash
 go install github.com/tools-tensorsecurityacademy/SubScape/cmd/subscape@latest
 ```
+
+### Or build manually
+```
+git clone https://github.com/tools-tensorsecurityacademy/SubScape.git
+cd SubScape
+go build -trimpath -ldflags="-s -w" -o subscape cmd/subscape/main.go
+sudo mv subscape /usr/local/bin/  # optional: make it available globally
+```
+
+### Usage
+```
+subscape -d example.com
+```
+
+### Common Options
+```
+Flag,Description
+-d <domain>,Target domain (required)
+-o <file>,Save subdomains to file
+-silent,Only output subdomains (great for piping)
+-v,Verbose output (shows source progress in silent mode)
+"-nc, -no-color",Disable colored output
+"-ls, -list-sources",List all available sources and exit
+-stats,Show how many new unique subdomains each source contributed
+-version,Show version and exit
+-h,Show help with banner
+```
+
+
