@@ -3,8 +3,19 @@
 **Passive Subdomain Enumeration Tool**  
 **Version 1.0** – by **Alpha Team (Tensor Security Academy)**
 
-![SubScape Banner](https://via.placeholder.com/800x200/000000/00FF41?text=SubScape+-+Passive+Subdomain+Enumeration)  
-*(Imagine the big green "SubScape" ASCII art here when you run the tool!)*
+```
+ _____         _      _____
+/  ___|       | |    /  ___|
+\ `--.  _   _ | |__  \ `--.   ___   __ _  _ __    ___
+ `--. \| | | || '_ \  `--. \ / __| / _` || '_ \  / _ \
+/\__/ /| |_| || |_) |/\__/ /| (__ | (_| || |_) ||  __/
+\____/  \__,_||_.__/ \____/  \___| \__,_|| .__/  \___|
+                                         | |
+                                         |_|
+Version 1.0
+by Team Alpha (Tensor Security Academy)
+Passive Subdomain Enumeration - 18+ Sources - No API Keys
+```
 
 SubScape is a fast, beautiful, and completely **passive** subdomain enumeration tool written in Go. It aggressively collects subdomains from **18+ public sources** without requiring any API keys.
 
